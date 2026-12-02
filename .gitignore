@@ -1,0 +1,10 @@
+
+# Archivos compilados de Java
+bin/
+*.class
+
+# Base de datos local
+calculadora.db
+
+# Archivos temporales
+*.log
