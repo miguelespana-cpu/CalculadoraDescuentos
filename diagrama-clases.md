@@ -63,7 +63,6 @@ classDiagram
 
     Producto <|-- Bebida
     Producto <|-- Comida
-    ReglaDescuento <|.. DescuentoService : utiliza
     DescuentoService --> ReglaDescuento
     VentanaPrincipal --> DescuentoService
     VentanaPrincipal --> BaseDatosService
